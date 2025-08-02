@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Countdown Timer</h1>
+    <form>
+        <div class="container">
+            <div>
+                <label for="month">Month:</label><br>
+                <input type="text" id="month" name="month">
+            </div>
+            <p><strong>/</strong></p>
+            <div>
+                <label for="day">Day:</label><br>
+                <input type="text" id="day" name="day">
+            </div>
+            <p><strong>/</strong></p>
+            <div>
+                <label for="year">Year:</label><br>
+                <input type="text" id="year" name="year">
+            </div>
+        </div>
+
+        <div class="container">
+            <div>
+                <label for="hour">Hour:</label><br>
+                <input type="text" id="hour" name="hour">
+            </div>
+            <p>:</p>
+            <div>
+                <label for="minute">Minute:</label><br>
+                <input type="text" id="minute" name="minute">
+            </div>
+            <p>:</p>
+            <div>
+                <label for="second">Second:</label><br>
+                <input type="text" id="second" name="second">
+            </div>
+        </div>
+
+        <input type="radio" id="weeks_recension" name="time_unit" value="Weeks / Days / Hours / Minutes / Seconds">
+        <label for="weeks">Weeks / Days / Hours / Minutes / Seconds</label><br>
+        <input type="radio" id="days_long_recension" name="time_unit" value="Days / Hours / Minutes / Seconds">
+        <label for="days">Days / Hours / Minutes / Seconds</label><br>
+        <input type="radio" id="just_days" name="time_unit" value="Just Days">
+        <label for="just_days">Just Days</label><br>
+
+        <button id="startButton" style="margin-top: 17.5px;">Create Countdown</button>
+
+    </form>
+
+    <div id="countdown"></div>
+
+
+</body>
+</html>
